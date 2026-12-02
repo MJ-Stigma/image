@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020806">
+  <title>Terminal de extracción</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="terminal" role="main" aria-live="polite">
+    <header class="topbar">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <span class="window-title">SYSTEM TERMINAL — EXTRACTOR v2.4</span>
+      <span class="status"><i></i> CONECTADO</span>
+    </header>
+
+    <section id="running" class="screen">
+      <div class="brand">╔══════════════════════════════════════╗</div>
+      <h1>EXTRAYENDO ARCHIVOS<span class="blink">...</span></h1>
+      <p class="subtitle">PROCESO DE DIAGNÓSTICO Y EXTRACCIÓN</p>
+      <div class="rule"></div>
+      <div class="log" id="log">
+        <p>&gt; Inicializando entorno seguro...</p>
+        
+        <p>&gt; Esperando inicio del proceso<span class="blink">_</span></p>
+      </div>
+      <div class="progress-meta"><span>PROGRESO</span><strong id="percent">1%</strong></div>
+      <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+      <div class="stats">
+        <div><span>ARCHIVOS</span><b id="count">0 / 1,284</b></div>
+        <div><span>ESTADO</span><b id="state">EJECUTANDO</b></div>
+        <div><span>TIEMPO</span><b id="timer">00:30</b></div>
+      </div>
+      <p class="warning">NO CIERRE ESTA VENTANA MIENTRAS SE COMPLETA EL PROCESO</p>
+      <div class="rule"></div>
+    
+    </section>
+
+    <section id="prank" class="screen hidden">
+      <div class="big-check">✓</div>
+      <p class="subtitle">PROCESO COMPLETADO</p>
+      <h1 class="glitch">¡STIGMA ... MJ!</h1>
+      <h2 class="message">proceso completado tengo el comtrol</h2>
+      <div class="fake-shutdown">
+        <span class="power">⏻ MaJo</span>
+       
+      </div>
+    
+      <button id="again">Cerrar</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
